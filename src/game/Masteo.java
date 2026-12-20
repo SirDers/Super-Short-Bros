@@ -13,13 +13,12 @@ public class Masteo extends Asteo {
 	public int getType() {
 		return 4;
 	}
-	
+
 	@Override
 	protected void loadImages() {
 		images.add(new Image("file:resources/images/objects/enemies/masteo/masteo-1.png"));
 		images.add(new Image("file:resources/images/objects/enemies/masteo/masteo-2.png"));
 		images.add(new Image("file:resources/images/objects/enemies/masteo/masteo-3.png"));
 		images.add(new Image("file:resources/images/objects/enemies/masteo/masteo-4.png"));
-		images.add(new Image("file:resources/images/objects/enemies/masteo/asteo-squish.png"));
 	}
 }

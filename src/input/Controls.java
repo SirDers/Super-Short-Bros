@@ -21,7 +21,11 @@ public class Controls {
 
     public static void keyReleased(KeyCode key) {
         heldKeys.remove(key);
-        pressedKeys.remove(key);
+    }
+
+    public static void clear() {
+        heldKeys.clear();
+        pressedKeys.clear();
     }
 
     public static void endFrame() {

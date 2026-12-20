@@ -6,7 +6,7 @@ public class ObjectFactory {
     public static PhysicsObject createObject(int type, int spawnX, int spawnY, int level) {
         switch (type) {
             case 0:
-                return new Player(spawnX, spawnY, 0.75, 1.75, 1.0/128, 637.0/1920, 21.0/64, 7.0/16);
+                return new Player(spawnX, spawnY);
             case 1:
                 return new Stella(spawnX, spawnY, 1, 1, level);
             case 2:

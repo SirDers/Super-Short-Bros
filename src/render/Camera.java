@@ -48,19 +48,9 @@ public class Camera {
     public double getY() {
         return y;
     }
-    
+
     private void cameraEdge(double edgeX, double edgeY) {
-    	if (x < edgeX) {
-    		x = edgeX;
-    	}
-    	if (x > (Tiles.WIDTH) * Tiles.SIZE - Main.CANVAS_WIDTH - edgeX) {
-    		x = (Tiles.WIDTH) * Tiles.SIZE - Main.CANVAS_WIDTH - edgeX;
-    	}
-    	if (y < edgeY) {
-    		y = edgeY;
-    	}
-    	if (y > (Tiles.HEIGHT) * Tiles.SIZE - Main.CANVAS_HEIGHT - edgeY) {
-    		y = (Tiles.HEIGHT) * Tiles.SIZE - Main.CANVAS_HEIGHT - edgeY;
-    	}
+        x = Math.max(edgeX, Math.min(x, Tiles.WIDTH * Tiles.SIZE - viewportWidth - edgeX));
+        y = Math.max(edgeY, Math.min(y, Tiles.HEIGHT * Tiles.SIZE - viewportHeight - edgeY));
     }
 }
